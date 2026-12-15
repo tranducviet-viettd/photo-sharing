@@ -1,0 +1,23 @@
+{
+  "name": "photo-sharing-backend",
+  "version": "1.0.0",
+  "description": "Backend for Photo Sharing Lab 2",
+  "main": "index.js",
+  "scripts": {
+    "start": "node lserver.cjs",
+    "start:mongo": "node index.js",
+    "dev": "nodemon lserver.cjs"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "16.4.5",
+    "express": "5.2.1",
+    "express-session": "^1.19.0",
+    "mongoose": "8.3.3",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "private": true
+}
